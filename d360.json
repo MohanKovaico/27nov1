@@ -18,6 +18,11 @@
           "paths": [
             { "langs": ["en"], "path": "start-here/your-first-change.md" }
           ]
+        },
+        {
+          "paths": [
+            { "langs": ["en"], "path": "your-readers/search.md" }
+          ]
         }
       ]
     },
@@ -73,11 +78,6 @@
         {
           "paths": [
             { "langs": ["en"], "path": "your-readers/the-knowledge-base-site.md" }
-          ]
-        },
-        {
-          "paths": [
-            { "langs": ["en"], "path": "your-readers/search.md" }
           ]
         },
         {

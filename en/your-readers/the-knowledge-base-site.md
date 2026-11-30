@@ -1,6 +1,7 @@
 ---
 title: The knowledge base site
 internalDescription: What readers receive, how it relates to the repository, and what is configured rather than written.
+hidden: true
 tags:
   - admin
   - readers
