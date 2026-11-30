@@ -15,7 +15,7 @@ display:
   outline: true
 ---
 
-Document360 has two product types. This project is the Git-backed one.a
+Document360 has two product types. This project is the Git-backed one.aaaaa
 
 |  | <span data-variable="productType">{{variable.productType}}</span> | <span data-variable="siblingType">{{variable.siblingType}}</span> |
 | :--- | :--- | :--- |
