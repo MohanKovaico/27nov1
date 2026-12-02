@@ -35,6 +35,10 @@
       "group": "Topic"
     },
     {
+      "uniqueId": "new-day",
+      "name": "new day"
+    },
+    {
       "uniqueId": "publishing",
       "name": "publishing",
       "description": "Review, approval and getting content to readers.",
